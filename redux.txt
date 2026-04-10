@@ -1,0 +1,22 @@
+# Redux
+For learn redux we can go and search react-redux and go "Quick start".
+then after make a folder in src/app/store.js.
+
+#Setup-project
+1)store
+2)Action
+)Reducer(s)
+
+#Create a Redux State Slice
+Add a new file named src/features/counter/counterSlice.js
+when we are worked on redux state slice then 
+1.import to createslice
+2.initialState [according to your project]
+3.createSlice()  
+and export it 
+and import in store file and include to the reducer
+
+# Provider
+it is used for redux store to any nested component
+
+use ko select karne ke liye useSelector ka use karte hai
